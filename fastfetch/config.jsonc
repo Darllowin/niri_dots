@@ -75,11 +75,9 @@
       "keyColor": "blue",
     },
     {
-      "type": "command",
+      "type": "packages",
       "key": "├─󰏖",
       "keyColor": "blue",
-      "text": "emerge_count=$(qlist -I 2>/dev/null | wc -l); cargo_count=$(cargo install --list 2>/dev/null | tail -n +2 | grep -c '^\\S'); go_count=$(ls ~/go/bin/ 2>/dev/null | wc -l); parts=\"$emerge_count (emerge)\"; [ \"$cargo_count\" -gt 0 ] && parts=\"$parts, $cargo_count (cargo)\"; [ \"$go_count\" -gt 0 ] && parts=\"$parts, $go_count (go)\"; echo \"$parts\"",
-      "format": "{1}",
     },
     {
       "type": "uptime",

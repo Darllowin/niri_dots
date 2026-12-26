@@ -2,6 +2,8 @@ if status is-interactive
     set -x GPG_TTY (tty)
 end
 
+alias sudo="doas"
+
 set -g fish_greeting
 
 fish_add_path $HOME/go/bin

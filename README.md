@@ -7,12 +7,8 @@
 *   **Editors**:
     *   **helix**
     *   **zed**
-*   **Utils**:
-    *   **bat** 
+*   **Utils**: 
     *   **btop** 
     *   **fastfetch**
-    *   **fuzzel** 
-    *   **mako**
-    *   **waybar** 
-    *   **yazi** 
-    *   **swayidle** & **swaylock** 
+    *   **luciole**
+    *   **noctalia**

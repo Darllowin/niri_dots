@@ -15,7 +15,7 @@ input {
 
 output "eDP-1" {
     mode "2560x1600@120.000"
-    scale 1
+    scale 1.25
     variable-refresh-rate
 }
 
@@ -133,10 +133,9 @@ binds {
     Mod+Shift+Slash { show-hotkey-overlay; }
 
     Mod+D hotkey-overlay-title="Run an Application: launcher" { spawn "noctalia" "msg" "panel-toggle" "launcher"; }
-    Mod+Q hotkey-overlay-title="Open a Terminal: kitty" { spawn "kitty"; }
-    //Mod+D hotkey-overlay-title="Run an Application: fuzzel" { spawn "fuzzel"; }
-    Mod+B hotkey-overlay-title="Open a Browser: chromium" { spawn "zen"; }
-    Mod+Shift+W hotkey-overlay-title="Restart waybar" { spawn "/home/darllowin/.config/waybar/waybar.sh"; }
+    Mod+Q hotkey-overlay-title="Open a Terminal: foot" { spawn "foot"; }
+    Mod+Ctrl+F hotkey-overlay-title="Open a file manager: luciole" { spawn "luciole"; }
+    Mod+B hotkey-overlay-title="Open a Browser: zen-browser" { spawn "zen"; }
 
     XF86AudioRaiseVolume allow-when-locked=true { spawn "wpctl" "set-volume" "@DEFAULT_AUDIO_SINK@" "0.1+"; }
     XF86AudioLowerVolume allow-when-locked=true { spawn "wpctl" "set-volume" "@DEFAULT_AUDIO_SINK@" "0.1-"; }

@@ -18,7 +18,7 @@ entry = "widget.luau"
   type = "string_map"
   label_key = "settings.window_icons.label"
   description_key = "settings.window_icons.description"
-  default = {}
+  default = { "Bitwarden" = "󰢬", "Throne" = "󰖂", "brave-browser" = "", "chromium-browser" = "", "de.haeckerfelix.Fragments" = "", "dev.zed.Zed" = "󰨞", "foot" = "", "io.github.kukuruzka165.materialgram" = "", "kitty" = "", "mpv" = "", "obsidian" = "󱞁", "org.gnome.Nautilus" = "󰝰", "steam" = "", "vesktop" = "", "zen" = "󰰷" }
 
   [[widget.setting]]
   key = "icon_default"
